@@ -240,3 +240,11 @@ h4 {
   color: #ffffff !important;
   border-bottom: none;
 }
+.headshot {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  border: 3px solid #9B7EC8;
+}
