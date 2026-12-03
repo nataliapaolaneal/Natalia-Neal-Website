@@ -236,8 +236,7 @@ h4 {
     grid-template-columns: 1fr;
     gap: 1rem;
   }
-}
 .card a.btn-primary {
-  color: #ffffff;
+  color: #ffffff !important;
   border-bottom: none;
 }
