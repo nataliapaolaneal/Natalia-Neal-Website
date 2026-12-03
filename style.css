@@ -237,3 +237,7 @@ h4 {
     gap: 1rem;
   }
 }
+.card a.btn-primary {
+  color: #ffffff;
+  border-bottom: none;
+}
